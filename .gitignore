@@ -1,0 +1,51 @@
+# =============================================================================
+# SoundSync (UCG_AppMusical) — .gitignore
+# =============================================================================
+
+# --- Variables de entorno y credenciales locales ---
+.env
+.env.*
+!.env.example
+config/db.local.php
+
+# --- Archivos multimedia subidos localmente (conserva estructura con .gitkeep) ---
+uploads/audio/*
+!uploads/audio/.gitkeep
+uploads/covers/*
+!uploads/covers/.gitkeep
+
+# --- Respaldos y volcados locales de BD (sql/database.sql y sql/consultas.sql SÍ se suben) ---
+*.sql.gz
+*.sql.bak
+*.dump
+*.bak
+sql/*seed*.sql
+sql/*backup*.sql
+sql/*dump*.sql
+
+# --- PHP / Dependencias / Logs / Caché ---
+vendor/
+composer.phar
+*.log
+error_log
+php_errorlog
+tmp/
+cache/
+
+# --- Sistemas operativos ---
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# --- Editores e IDEs ---
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~

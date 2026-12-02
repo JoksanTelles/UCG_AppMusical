@@ -31,6 +31,9 @@ UCG_AppMusical/
 │       └── admin.js          # Cliente del módulo administrador (Dashboard + CRUD)
 ├── config/
 │   └── db.php                # Conexión PDO a MySQL (UCG_AppMusical)
+├── docs/                     # Guías técnicas del proyecto
+│   ├── GUIA_CONSULTAS_PHP_JS.md        # Guía para principiantes (PHP + JS + MySQL)
+│   └── DOCUMENTACION_BASE_DE_DATOS.md  # Documentación oficial de BD y catálogo SQL
 ├── modules/
 │   ├── layouts/              # Plantillas y encabezados compartidos
 │   │   ├── bootstrap_ui.php
@@ -95,3 +98,8 @@ UCG_AppMusical/
 3. **Abrir en el navegador**:
    - Aplicación: `http://localhost:8000/`
    - Panel Administrador: `http://localhost:8000/admin`
+
+## Guías y Documentación
+
+- [Guía de Consultas a la Base de Datos para Principiantes (PHP + JavaScript)](docs/GUIA_CONSULTAS_PHP_JS.md)
+- [Documentación Técnica de la Base de Datos y Catálogo Completo de Consultas](docs/DOCUMENTACION_BASE_DE_DATOS.md)
